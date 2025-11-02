@@ -1,0 +1,6 @@
+BASE_URL: https://useinsider.com/
+BROWSER: Chrome
+TEST_OUTPUT_DIRECTORY: test-output
+FIREFOX_BINARY_PATH: C:\\Program Files\\Mozilla Firefox\\firefox.exe
+ELEMENT_VISIBLE_TIMEOUT: 10000
+ELEMENT_VISIBLE_POLLING: 1000
